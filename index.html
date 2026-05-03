@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Wave Aquaponic | نظام أكوابونيك ذكي بـ IoT</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="logo.png" class="logo-img">
+                <h1>GREEN WAVE <span>AQUAPONIC</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#products">النماذج</a></li>
+                    <li><a href="#features">التقنيات</a></li>
+                    <li><a href="#specs">المواصفات</a></li>
+                    <li><a href="#contact">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="badge">STEM Gharbiya | Grade 11 | Group 19214</span>
+                <h1>نظام أكوابونيك <span class="highlight">ذكي</span> بالكامل<br>يعمل بـ<span class="highlight">إنترنت الأشياء</span></h1>
+                <p>اجمع بين تربية أسماك البلطي وزراعة النعناع في نظام واحد موفر للمياه، مع مراقبة وتحكم آلي عبر تطبيق جوال. حل مستدام لمستقبل الزراعة في مصر.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">اكتشف النماذج <i class="fas fa-arrow-left"></i></a>
+                    <a href="#contact" class="btn btn-outline">تواصل مع المبيعات</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">+98%</span>
+                        <span class="stat-label">كفاءة استخدام المياه</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">6h</span>
+                        <span class="stat-label">تشغيل بدون تدخل بشري</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">بارامترات مراقبة</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="prototype-showcase">
+                    <img src="protofilo Cover.jpg" class="main-img">
+                    <div class="floating-icons">
+                        <div class="icon temp"><i class="fas fa-thermometer-half"></i><span>25-28°C</span></div>
+                        <div class="icon tds"><i class="fas fa-tint"></i><span>TDS: 500ppm</span></div>
+                        <div class="icon fish"><i class="fas fa-fish"></i><span>البلطي</span></div>
+                        <div class="icon plant"><i class="fas fa-leaf"></i><span>النعناع</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>نماذج <span class="highlight">Green Wave Aquaponic</span></h2>
+                <p>اختر النموذج المناسب لاحتياجاتك - كل نموذج مزود بنظام تحكم آلي وتطبيق جوال</p>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 - Home -->
+                <div class="product-card">
+                    <div class="product-badge">الأكثر مبيعًا</div>
+                    <div class="product-image">
+                        <img src="protofilo Cover.jpg">
+                    </div>
+                    <div class="product-info">
+                        <h3>Green Wave <span>Home</span></h3>
+                        <div class="product-specs">
+                            <div class="spec"><i class="fas fa-fish"></i> 15-20 سمكة</div>
+                            <div class="spec"><i class="fas fa-leaf"></i> 12 نبتة نعناع</div>
+                            <div class="spec"><i class="fas fa-microchip"></i> 3 مستشعرات</div>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$299</span>
+                            <span class="old-price">$399</span>
+                        </div>
+                        <div class="product-features">
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> خزان 50 لتر</li>
+                                <li><i class="fas fa-check-circle"></i> تطبيق جوال كامل</li>
+                                <li><i class="fas fa-check-circle"></i> مراقبة TDS, درجة الحرارة</li>
+                            </ul>
+                        </div>
+                        <button class="btn-add-to-cart" data-product="Green Wave Home" data-price="299">
+                            <i class="fas fa-shopping-cart"></i> اطلب الآن
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 - Pro -->
+                <div class="product-card featured">
+                    <div class="product-badge">احترافي</div>
+                    <div class="product-image">
+                        <img src="500.png">
+                    </div>
+                    <div class="product-info">
+                        <h3>Green Wave <span>Pro</span></h3>
+                        <div class="product-specs">
+                            <div class="spec"><i class="fas fa-fish"></i> 50-70 سمكة</div>
+                            <div class="spec"><i class="fas fa-leaf"></i> 40 نبتة نعناع</div>
+                            <div class="spec"><i class="fas fa-microchip"></i> 6 مستشعرات</div>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$599</span>
+                            <span class="old-price">$799</span>
+                        </div>
+                        <div class="product-features">
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> خزان 150 لتر</li>
+                                <li><i class="fas fa-check-circle"></i> تطبيق + لوحة تحكم</li>
+                                <li><i class="fas fa-check-circle"></i> مستشعر DO إضافي</li>
+                                <li><i class="fas fa-check-circle"></i> مضخة طاقة شمسية</li>
+                            </ul>
+                        </div>
+                        <button class="btn-add-to-cart" data-product="Green Wave Pro" data-price="599">
+                            <i class="fas fa-shopping-cart"></i> اطلب الآن
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 - Commercial -->
+                <div class="product-card">
+                    <div class="product-badge">تجاري</div>
+                    <div class="product-image">
+                        <img src="Commerical.png">
+                    </div>
+                    <div class="product-info">
+                        <h3>Green Wave <span>Commercial</span></h3>
+                        <div class="product-specs">
+                            <div class="spec"><i class="fas fa-fish"></i> 200+ سمكة</div>
+                            <div class="spec"><i class="fas fa-leaf"></i> 150 نبتة</div>
+                            <div class="spec"><i class="fas fa-microchip"></i> 12 مستشعر</div>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$1,499</span>
+                            <span class="old-price">$1,999</span>
+                        </div>
+                        <div class="product-features">
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> خزان 500+ لتر</li>
+                                <li><i class="fas fa-check-circle"></i> نظام RAS كامل</li>
+                                <li><i class="fas fa-check-circle"></i> تحكم سحابي</li>
+                                <li><i class="fas fa-check-circle"></i> دعم فني 24/7</li>
+                            </ul>
+                        </div>
+                        <button class="btn-add-to-cart" data-product="Green Wave Commercial" data-price="1499">
+                            <i class="fas fa-shopping-cart"></i> اطلب الآن
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IoT & Mobile App Section -->
+    <section class="iot-section">
+        <div class="container">
+            <div class="iot-content">
+                <div class="iot-text">
+                    <span class="badge">نظام إنترنت الأشياء</span>
+                    <h2>تحكم كامل من<br><span class="highlight">هاتفك المحمول</span></h2>
+                    <p>تطبيق Green Wave الذكي يتيح لك مراقبة والتحكم في نظام الأكوابونيك من أي مكان في العالم. استقبل إشعارات فورية، وشاهد بيانات المستشعرات في الوقت الفعلي، وتحكم في المحركات عن بُعد.</p>
+                    <div class="iot-features">
+                        <div class="iot-feature">
+                            <i class="fas fa-chart-line"></i>
+                            <div>
+                                <h4>بيانات حية</h4>
+                                <p>مراقبة TDS، درجة الحرارة، مستوى الماء لحظة بلحظة</p>
+                            </div>
+                        </div>
+                        <div class="iot-feature">
+                            <i class="fas fa-bell"></i>
+                            <div>
+                                <h4>تنبيهات ذكية</h4>
+                                <p>إشعارات عند تجاوز القيم المثلى</p>
+                            </div>
+                        </div>
+                        <div class="iot-feature">
+                            <i class="fas fa-robot"></i>
+                            <div>
+                                <h4>تحكم آلي</h4>
+                                <p>تشغيل المحركات أوتوماتيكيًا أو يدويًا</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="app-buttons">
+                        <a href="#" class="btn-download"><i class="fab fa-apple"></i> App Store</a>
+                        <a href="#" class="btn-download"><i class="fab fa-google-play"></i> Google Play</a>
+                    </div>
+                </div>
+                <div class="iot-mockup">
+                    <img src="App Interface.png">
+                    <div class="qr-code">
+                        <img src="WhatsApp Image 2026-05-03 at 5.00.07 PM.jpeg">
+                        <p>اسكان QR لتحميل التطبيق</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sensors & Actuators Section -->
+    <section id="specs" class="sensors-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>المستشعرات <span class="highlight">والمحركات</span></h2>
+                <p>كل نموذج مزود بمجموعة متكاملة من المستشعرات والمحركات لتحقيق بيئة مثالية</p>
+            </div>
+            <div class="sensors-grid">
+                <div class="sensor-card">
+                    <i class="fas fa-thermometer-half"></i>
+                    <h3>مستشعر درجة الحرارة</h3>
+                    <p>DS18B20</p>
+                    <span class="sensor-range">النطاق: 25-28°C</span>
+                </div>
+                <div class="sensor-card">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <h3>مستشعر TDS</h3>
+                    <p>مقياس المواد الصلبة الذائبة</p>
+                    <span class="sensor-range">النطاق: 400-600 ppm</span>
+                </div>
+                <div class="sensor-card">
+                     <i class="fas fa-water"></i>
+                    <h3>مستشعر مستوى الماء</h3>
+                    <p>Ultrasonic HC-SR04</p>
+                    <span class="sensor-range">النطاق: 90-100%</span>
+                </div>
+                <div class="sensor-card">
+                    <i class="fas fa-wind"></i>
+                    <h3>مروحة تبريد</h3>
+                    <p>تحكم بـ Relay</p>
+                    <span class="sensor-range">قدرة: 12V</span>
+                </div>
+                <div class="sensor-card">
+                    <i class="fas fa-syringe"></i>
+                    <h3>مضخة تغذية</h3>
+                    <p>تحكم بـ Servo Motor</p>
+                    <span class="sensor-range">للعناصر المغذية</span>
+                </div>
+                <div class="sensor-card">
+                    <i class="fas fa-water"></i>
+                    <h3>مضخة مياه</h3>
+                    <p>تدوير المياه</p>
+                    <span class="sensor-range">قدرة: 12V</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <section class="why-us">
+    <div class="container">
+        <div class="section-header">
+            <h2>لماذا <span class="highlight">Green Wave؟</span></h2>
+            <p>نظام متكامل يجمع بين التكنولوجيا والاستدامة لتحقيق أفضل إنتاج</p>
+        </div>
+
+        <div class="why-grid">
+            <div class="why-card">
+                <i class="fas fa-tint"></i>
+                <h3>توفير المياه</h3>
+                <p>يوفر أكثر من 90% من استهلاك المياه مقارنة بالزراعة التقليدية</p>
+            </div>
+
+            <div class="why-card">
+                <i class="fas fa-robot"></i>
+                <h3>تحكم ذكي</h3>
+                <p>مراقبة وتحكم كامل عبر تطبيق الهاتف باستخدام IoT</p>
+            </div>
+
+            <div class="why-card">
+                <i class="fas fa-leaf"></i>
+                <h3>زراعة مستدامة</h3>
+                <p>إنتاج نباتات عضوية بدون مواد كيميائية</p>
+            </div>
+
+            <div class="why-card">
+                <i class="fas fa-chart-line"></i>
+                <h3>إنتاج أعلى</h3>
+                <p>زيادة الإنتاجية مع تقليل التكاليف على المدى الطويل</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-card">
+                <div class="contact-info">
+                    <h2>احصل على <span class="highlight">عرض سعر</span></h2>
+                    <p>فريق Green Wave جاهز للإجابة على استفساراتك وتقديم استشارة مجانية حول النظام المناسب لك</p>
+                    <div class="info-details">
+                        <div><i class="fas fa-phone"></i> 01280144318</div>
+                        <div><i class="fas fa-envelope"></i> info@greenwaveaquaponic.com</div>
+                        <div><i class="fas fa-map-marker-alt"></i> STEM Gharbiya School, Egypt</div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="الاسم الكامل" required>
+                    <input type="email" placeholder="البريد الإلكتروني" required>
+                    <input type="tel" placeholder="رقم الهاتف">
+                    <select>
+                        <option>النموذج المهتم به</option>
+                        <option>Green Wave Home</option>
+                        <option>Green Wave Pro</option>
+                        <option>Green Wave Commercial</option>
+                    </select>
+                    <textarea placeholder="رسالتك..."></textarea>
+                    <button type="submit" class="btn-submit">إرسال الطلب <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>GREEN WAVE <span>AQUAPONIC</span></h3>
+                    <p>حلول أكوابونيك ذكية لمستقبل مستدام</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#products">النماذج</a></li>
+                        <li><a href="#features">المميزات</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك لتعرف آخر العروض والتحديثات</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="بريدك الإلكتروني">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Green Wave Aquaponic | STEM Gharbiya - Grade 11 - Group 19214 | جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> سلة الشراء</h3>
+            <button class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">السلة فارغة</p>
+        </div>
+        <div class="cart-total">
+            <span>المجموع:</span>
+            <span id="cartTotal">$0</span>
+        </div>
+        <button class="checkout-btn" id="checkoutBtn">إتمام الشراء</button>
+    </div>
+
+    <div class="cart-icon" id="cartIcon">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count" id="cartCount">0</span>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
